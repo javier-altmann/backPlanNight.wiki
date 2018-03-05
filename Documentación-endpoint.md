@@ -1,7 +1,7 @@
 # ENDPOINTS PLAN NIGHT
 
-[Usuarios](s)
+[Usuarios](https://github.com/javier-altmann/backPlanNight/wiki/Usuarios)
 
-[Grupos](gr)
+[Grupos](https://github.com/javier-altmann/backPlanNight/wiki/Grupos)
 
-[Establecimientos](ES)
+[Establecimientos](https://github.com/javier-altmann/backPlanNight/wiki/Establecimientos)
