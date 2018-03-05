@@ -24,7 +24,7 @@ Si existen parámetros de URL, especifíquelos de acuerdo con el nombre menciona
 id=[integer] 
 ejemplo: id = 12 Ejemplo 
 
-## opcional 
+## Opcional 
 photo_id=[alphanumeric] 
 : photo_id = 2345kj3
 Parámetros de datos	
